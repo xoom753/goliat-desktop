@@ -1,0 +1,11 @@
+services:
+  dev:
+    image: node:26-trixie-slim
+    volumes:
+      - .:/app
+    # ports:
+    #   - '3000:3000'
+    tty: true
+    working_dir: /app
+    environment:
+      - RAILS_ENV=development
