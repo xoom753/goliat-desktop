@@ -7,7 +7,7 @@ function createWindow () {
   const win = new BrowserWindow({ width: 800, height: 1500 })
 
   const loadOptions = { extraHeaders: 'skip_zrok_interstitial: 1\n' }
-  // win.loadURL(goliatHost, loadOptions)
+  win.loadURL(goliatLocalHost, loadOptions)
 
   const template = [
     ...(process.platform === 'darwin' ? [{ role: 'appMenu' }] : []),
