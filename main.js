@@ -2,9 +2,10 @@ const { app, BrowserWindow, Menu, session } = require('electron')
 
 function createWindow () {
   const goliatHost = 'https://goliatt.shares.zrok.io/'
-  const goliatLocalHost = process.platform === 'darwin' ? 'http://localhost:3001/' : 'http://localhost:9001/'
+  // const goliatLocalHost = process.platform === 'darwin' ? 'http://localhost:3001/' : 'http://localhost:9001/'
+  const goliatLocalHost = 'http://localhost:9001/'
 
-  const win = new BrowserWindow({ width: 800, height: 1500 })
+  const win = new BrowserWindow({ width: 1200, height: 1000 })
 
   const loadOptions = { extraHeaders: 'skip_zrok_interstitial: 1\n' }
   win.loadURL(goliatLocalHost, loadOptions)
@@ -28,7 +29,7 @@ function createWindow () {
         },
       ]
     },
-    { role: 'editMenu', submenu: [] },
+    { role: 'editMenu' },
     // { role: 'viewMenu', submenu: [] },
     // { role: 'windowMenu', submenu: [] },
   ]
